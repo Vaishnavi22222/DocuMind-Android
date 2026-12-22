@@ -1,0 +1,26 @@
+# Android Studio
+*.iml
+.gradle/
+local.properties
+.idea/
+.DS_Store
+
+# Android build files
+/build/
+/app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Kotlin cache
+.kotlin/
+
+# Python virtual environment
+.venv/
+
+# Backend is maintained in a separate repository
+/Backend/
+
+# Environment variables
+.env
+.env.*
