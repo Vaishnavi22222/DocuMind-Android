@@ -124,9 +124,6 @@ git clone <YOUR_ANDROID_REPOSITORY_URL>
 
 The application is configured to communicate with the deployed backend.
 
-## Screenshots
-
-Screenshots of the application will be added here.
 
 ## Future Improvements
 
@@ -139,4 +136,5 @@ Screenshots of the application will be added here.
 
 ## Author
 
-Developed as a personal project to explore Android development, AI integration, and Retrieval-Augmented Generation (RAG).
+**Vaishnavi Desai**  
+Android Developer | Kotlin | Jetpack Compose | AI Integration
